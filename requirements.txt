@@ -1,0 +1,16 @@
+# NexonInstaller dependencies
+#
+# These are ONLY for the installer suite (Nexon.py + Nexon_Torrent_Helper.py).
+# The assistant's own dependencies live in NexonTorrent/requirements.txt and are
+# installed by Nexon.py into a separate venv at %USERPROFILE%\.Nexon.
+#
+# Encoding: UTF-8. (Note: NexonTorrent/requirements.txt is UTF-16LE.)
+
+# Nexon.py - launcher / bootstrapper UI
+PySide6
+
+# Nexon_Torrent_Helper.py - payload downloader UI
+# NOTE: this script uses PyQt6, not PySide6. The two toolkits are installed
+# side by side on purpose; do not "unify" them without porting the script first.
+PyQt6
+requests
