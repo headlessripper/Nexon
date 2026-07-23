@@ -31,9 +31,6 @@ Nexon spreads itself across three places at runtime. Knowing which is which expl
 almost every "why isn't my change taking effect" question:
 
 ```
-D:\Sam\NexonInstaller\           <- this folder: source of the installer
-D:\Sam\NexonTorrent\             <- source of the assistant (the payload)
-
 %USERPROFILE%\NexonTorrent\      <- where the payload must physically live to run
 %USERPROFILE%\.Nexon\            <- the venv the launcher builds
 ```
