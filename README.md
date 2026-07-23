@@ -4,7 +4,7 @@ The installer and bootstrapper suite for **Nexon**. This folder does not contain
 assistant — it contains the two GUI programs that *get the assistant onto a machine
 and start it*.
 
-The assistant itself lives in [`D:\Sam\NexonTorrent`](../NexonTorrent/README.md).
+The assistant itself lives in [`%USERPROFILE%\NexonTorrent`](../README.md).
 
 ---
 
