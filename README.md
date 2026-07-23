@@ -1,7 +1,7 @@
 # Nexon (NexonTorrent)
 
 A fully local, Windows-only voice assistant ("Jarvis") built from a Qt desktop shell,
-a fleet of small FastAPI services, and GPU-accelerated local models — LLaMA for
+a fleet of small FastAPI services, and GPU-accelerated local models LLaMA for
 reasoning, Whisper for speech-to-text, Piper for speech, YOLO for camera presence,
 and a FAISS index over your own files.
 
